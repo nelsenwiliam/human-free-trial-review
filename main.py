@@ -7,6 +7,8 @@ REVIEW = (
 
 
 def main():
+    assert 1 <= len(REVIEW) <= 180
+    assert len(REVIEW.split()) <= 25
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(REVIEW + "\n")
